@@ -277,15 +277,15 @@ window.addEventListener('DOMContentLoaded', function () {
 </script>
 </head>
 <body>
-  <h2 style="text-align: center">「AI·디지털 기반 미래 인재 양성」성과공유회 및「미디어 아카데미」시사회</h2>
-  <p title="Randomizes non-overlapping numbers (integers) within the range of numbers entered below."><p style="text-align: center"><b>📢잠시 후 경품 추첨 이벤트가 시작됩니다. 당첨자는 등록데스크에서 경품을 수령해주세요.<b/>
+  <h2 style="text-align: center">2026 「AI · 디지털 기반 미래 인재 양성」 성과공유회</h2>
+  <p title="Randomizes non-overlapping numbers (integers) within the range of numbers entered below."><p style="text-align: center"><b>📢잠시 후 경품 추첨 이벤트가 시작됩니다. 당첨자는 앞으로 나와주세요.<b/>
   <form name="randomNumber">
     <p style="text-align: center"><span title="숫자 범위 (Range)">🔢랜덤 번호 추첨 범위</span>: &nbsp;<input type="number" size="6" id="startNUM" value="1" title="시작 값 (Begin)"/> ~ <input type="number" size="6" id="endNUM" value="100" title="끝 값 (End)" />&nbsp;&nbsp;&nbsp;&nbsp; <span title="추출 숫자의 갯수 (Count)">🎉행운의 당첨자 수</span>: &nbsp;<input type="number" size="6" id="selectNum" value="10" title="추출 숫자가 너무 큰 경우 오래 기다려야 할 수 있습니다." />&nbsp;&nbsp;&nbsp;&nbsp;
     </p>
     <div class="calcButton"><button class="btn-hover color-9" id="calcButton">지금 바로 추첨을 시작합니다!!</button>
 </div>
   </form>
-  <div id="console" title="추첨하기를 누르면 여기에 결과가 나와요. (Press the button to see the result.)"><p style="text-align: center"> 🎁여기에 무작위 당첨번호가 나타납니다!<br><br>1등: OOO(00명)&nbsp;&nbsp;&nbsp;&nbsp;2등: OOO(00명)&nbsp;&nbsp;&nbsp;&nbsp;3등: OOO(00명)</p></div>
+  <div id="console" title="추첨하기를 누르면 여기에 결과가 나와요. (Press the button to see the result.)"><p style="text-align: center"> 🎁여기에 무작위 당첨번호가 나타납니다!<br><br>1등: 2명&nbsp;&nbsp;&nbsp;&nbsp;2등: 2명&nbsp;&nbsp;&nbsp;&nbsp;3등: 2명</p></div>
 <div class="bg-video">
   <video class="bg-video__content" autoplay muted loop>
     <source src="https://videos.pexels.com/video-files/30696371/13134125_1920_1080_30fps.mp4" type="video/mp4" />
