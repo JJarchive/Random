@@ -316,7 +316,8 @@ window.addEventListener('DOMContentLoaded', function () {
     <div class="calcButton"><button class="btn-hover color-9" id="calcButton">지금 바로 추첨을 시작합니다!!</button>
 </div>
   </form>
-  <div id="console" title="추첨하기를 누르면 여기에 결과가 나와요. (Press the button to see the result.)"><p style="text-align: center"> 🎁여기에 무작위 당첨번호가 나타납니다!<br><br><p class="hologram-text">🥇1등 - 에어팟(2명)🎶<br><br>🥈2등 - 삼성 갤럭시 핏(2명)⌚<br><br>🥉3등 - 게이밍키보드(2명)⌨️</p></div>
+  <div id="console" title="추첨하기를 누르면 여기에 결과가 나와요. (Press the button to see the result.)"><p style="text-align: center"> 🎁여기에 무작위 당첨번호가 나타납니다!</p><br><p class="hologram-text">🥇1등 - 에어팟(2명)🎶<br><br>🥈2등 - 삼성 갤럭시 핏(2명)⌚<br><br>🥉3등 - 게이밍키보드(2명)⌨️</p>
+  </div>
 <div class="bg-video">
   <video class="bg-video__content" autoplay muted loop>
     <source src="https://videos.pexels.com/video-files/30696371/13134125_1920_1080_30fps.mp4" type="video/mp4" />
