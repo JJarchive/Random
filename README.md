@@ -171,7 +171,38 @@ input[type="submit"] {
     background-image: linear-gradient(to right, #25aae1, #4481eb, #04befe, #3f86ed);
     box-shadow: 0 4px 15px 0 rgba(65, 132, 234, 0.75);
 }  
-  
+ 
+.hologram-text {
+  display: inline-block;
+  font-weight: 800;
+  line-height: 1.65;
+  background: linear-gradient(
+110deg,
+    #ff2a85 10%,
+    #00e5ff 22%,
+    #ffd000 42%,
+    #b56cff 70%,
+    #00e1ff 88%,
+    #ff4ecd 100%
+  );
+  background-size: 250% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 8px rgba(122, 252, 255, 0.35))
+          drop-shadow(0 2px 6px rgba(0, 0, 0, 0.55)));
+  animation: hologram-shine 10s linear infinite;
+}
+
+@keyframes hologram-shine {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 250% center;
+  }
+}
 </style>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
@@ -285,7 +316,7 @@ window.addEventListener('DOMContentLoaded', function () {
     <div class="calcButton"><button class="btn-hover color-9" id="calcButton">지금 바로 추첨을 시작합니다!!</button>
 </div>
   </form>
-  <div id="console" title="추첨하기를 누르면 여기에 결과가 나와요. (Press the button to see the result.)"><p style="text-align: center"> 🎁여기에 무작위 당첨번호가 나타납니다!<br><br>1등: 2명&nbsp;&nbsp;&nbsp;&nbsp;2등: 2명&nbsp;&nbsp;&nbsp;&nbsp;3등: 2명</p></div>
+  <div id="console" title="추첨하기를 누르면 여기에 결과가 나와요. (Press the button to see the result.)"><p style="text-align: center"> 🎁여기에 무작위 당첨번호가 나타납니다!<br><br><p class="hologram-text">🥇1등 - 에어팟(2명)🎶<br><br>🥈2등 - 삼성 갤럭시 핏(2명)⌚<br><br>🥉3등 - 게이밍키보드(2명)⌨️</p></div>
 <div class="bg-video">
   <video class="bg-video__content" autoplay muted loop>
     <source src="https://videos.pexels.com/video-files/30696371/13134125_1920_1080_30fps.mp4" type="video/mp4" />
